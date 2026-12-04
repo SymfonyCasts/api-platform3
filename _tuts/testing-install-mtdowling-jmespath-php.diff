@@ -1,8 +1,8 @@
 diff --git a/composer.json b/composer.json
-index 79d09c6..e367421 100644
+index 4c9e803..2ef9d53 100644
 --- a/composer.json
 +++ b/composer.json
-@@ -87,6 +87,7 @@
+@@ -92,6 +92,7 @@
      },
      "require-dev": {
          "doctrine/doctrine-fixtures-bundle": "^3.4",
@@ -11,15 +11,15 @@ index 79d09c6..e367421 100644
          "symfony/browser-kit": "6.2.*",
          "symfony/css-selector": "6.2.*",
 diff --git a/composer.lock b/composer.lock
-index 054baca..28d7eda 100644
+index e4fb73f..45d745c 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "d7ad9bc758cd5c238ec692c32711286e",
-+    "content-hash": "7b3d388df1f96fca176a8b0151a4c877",
+-    "content-hash": "92f7dc4d5115685555101becbcc34f1c",
++    "content-hash": "84c87af119196b9d61cdeb972800b7bd",
      "packages": [
          {
              "name": "api-platform/core",

@@ -1,8 +1,8 @@
 diff --git a/composer.json b/composer.json
-index feca84d..79d09c6 100644
+index c3b6364..4c9e803 100644
 --- a/composer.json
 +++ b/composer.json
-@@ -96,6 +96,7 @@
+@@ -101,6 +101,7 @@
          "symfony/phpunit-bridge": "^6.2",
          "symfony/stopwatch": "6.2.*",
          "symfony/web-profiler-bundle": "6.2.*",
@@ -11,15 +11,15 @@ index feca84d..79d09c6 100644
      }
  }
 diff --git a/composer.lock b/composer.lock
-index 108e6d5..054baca 100644
+index 1fd4ae5..e4fb73f 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "4855b821f40168d8c9fa5fecda108838",
-+    "content-hash": "d7ad9bc758cd5c238ec692c32711286e",
+-    "content-hash": "ed0522bf5be02a54ab38b385a8f623c0",
++    "content-hash": "92f7dc4d5115685555101becbcc34f1c",
      "packages": [
          {
              "name": "api-platform/core",
