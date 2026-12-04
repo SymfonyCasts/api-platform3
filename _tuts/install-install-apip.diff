@@ -20,7 +20,7 @@ index b16915d..f61a206 100644
 +CORS_ALLOW_ORIGIN='^https?://(localhost|127\.0\.0\.1)(:[0-9]+)?$'
 +###< nelmio/cors-bundle ###
 diff --git a/composer.json b/composer.json
-index 8253fc9..6a56c90 100644
+index d3d8176..caa91e9 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -7,11 +7,27 @@
@@ -51,7 +51,7 @@ index 8253fc9..6a56c90 100644
          "symfony/yaml": "6.2.*"
      },
      "config": {
-@@ -62,8 +78,8 @@
+@@ -67,8 +83,8 @@
      "extra": {
          "symfony": {
              "allow-contrib": false,
@@ -63,15 +63,15 @@ index 8253fc9..6a56c90 100644
  }
 -
 diff --git a/composer.lock b/composer.lock
-index 6c23a1b..2884929 100644
+index a753f6f..975fc53 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,34 +4,137 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "5b8c579f212df617950186b6533c18e2",
-+    "content-hash": "36d5b4883eddff76e678f31c9d5ad6b9",
+-    "content-hash": "380875cbadebf0dd2ce093923249f440",
++    "content-hash": "6bc4accdb4f878bb9e4fb3cc53825fe0",
      "packages": [
          {
 -            "name": "psr/cache",

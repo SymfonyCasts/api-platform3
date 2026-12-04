@@ -1,8 +1,8 @@
 diff --git a/composer.json b/composer.json
-index 2fb7d11..7ac570c 100644
+index b930e37..1fc2d7b 100644
 --- a/composer.json
 +++ b/composer.json
-@@ -84,10 +84,12 @@
+@@ -89,10 +89,12 @@
          }
      },
      "require-dev": {
@@ -17,15 +17,15 @@ index 2fb7d11..7ac570c 100644
      }
  }
 diff --git a/composer.lock b/composer.lock
-index 2858f37..9cc80c4 100644
+index 814ac5f..0b40a1d 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "4e05a71089e9ccc5ff79370a3b171b07",
-+    "content-hash": "f2ab5d803fa5a64fc6fb412a68abb9e0",
+-    "content-hash": "5fde3c3b413669f0a666800823047470",
++    "content-hash": "665cbe5a53d7ada695fed23e22348fb0",
      "packages": [
          {
              "name": "api-platform/core",

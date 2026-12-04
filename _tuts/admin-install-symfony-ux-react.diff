@@ -16,7 +16,7 @@ index a1c6e90..7e8416f 100644
      "entrypoints": []
  }
 diff --git a/composer.json b/composer.json
-index 21ec3aa..acfb45f 100644
+index de3b613..26f808b 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -28,6 +28,7 @@
@@ -28,15 +28,15 @@ index 21ec3aa..acfb45f 100644
          "symfony/webpack-encore-bundle": "^1.16",
          "symfony/yaml": "6.2.*"
 diff --git a/composer.lock b/composer.lock
-index 380060f..d65d5d9 100644
+index d365c03..6991fc9 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "a2d0ac69ffb08ad55092521c96d3c138",
-+    "content-hash": "98a19080753671c566b9b8a045f4db2f",
+-    "content-hash": "55dc7c9163e44866d5f3a22ec9c5ab63",
++    "content-hash": "fa7c5eb77d8938cd5b3553202dacbc4f",
      "packages": [
          {
              "name": "api-platform/core",

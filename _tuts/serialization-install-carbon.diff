@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index ca3a534..2fb7d11 100644
+index 8b48d59..b930e37 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -13,6 +13,7 @@
@@ -11,15 +11,15 @@ index ca3a534..2fb7d11 100644
          "phpstan/phpdoc-parser": "^1.15",
          "symfony/asset": "6.2.*",
 diff --git a/composer.lock b/composer.lock
-index 896436e..2858f37 100644
+index d079bad..814ac5f 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "5ca3e513ef5737990eddf4c1ad77986d",
-+    "content-hash": "4e05a71089e9ccc5ff79370a3b171b07",
+-    "content-hash": "0c36dc061795f1d709314ac80710a11b",
++    "content-hash": "5fde3c3b413669f0a666800823047470",
      "packages": [
          {
              "name": "api-platform/core",
